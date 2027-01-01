@@ -1,0 +1,9 @@
+{
+  "name": "Grams to Cups — Kitchen Converter & Recipe Scaler",
+  "short_name": "Grams2Cups",
+  "description": "Convert grams to cups and scale recipes instantly for flour, sugar, butter, and 90+ baking ingredients.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14532d"
+}

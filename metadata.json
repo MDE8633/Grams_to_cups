@@ -1,0 +1,6 @@
+{
+  "name": "GramCup – Grams to Cups Converter",
+  "description": "Convert grams to cups and cups to grams accurately for flour, sugar, butter, milk, and 90+ baking ingredients with US, Metric, and UK cup standards, printable charts, and recipe scaling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,48 @@
+# Grams to Cups — Kitchen Converter & Recipe Scaler
+> Canonical site: https://grams2cups.com/ (grams2cups.online redirects via HTTP 301 to grams2cups.com)
+> Author: Mohammad Dawood Edris Ghanizada
+
+Grams to Cups is a precision ingredient converter and recipe scaler covering 90+ baking and cooking ingredients across four international cup standards:
+- US Customary Cup: 236.59 mL (8 US fl oz)
+- US Legal Cup: 240 mL (FDA nutrition label standard)
+- Metric Cup: 250 mL (Australia, Canada, New Zealand, South Africa)
+- UK Imperial Cup: 284.13 mL (10 imperial fl oz)
+
+## Formula
+Cups = Grams ÷ (Cup Volume in mL × Ingredient Bulk Density in g/mL)
+
+## Core Reference Weights (1 US Customary Cup)
+- All-Purpose Flour (spooned & leveled): 120 g (0.507 g/mL)
+- All-Purpose Flour (scooped): 142 g (0.600 g/mL)
+- Bread Flour: 127 g
+- Cake Flour: 114 g
+- Granulated White Sugar: 200 g (0.845 g/mL)
+- Brown Sugar (firmly packed): 213 g (0.900 g/mL)
+- Powdered / Icing Sugar: 120 g
+- Butter (unsalted or salted, 2 US sticks): 227 g (0.959 g/mL)
+- Whole Milk: 244 g
+- Water: 236.6 g (1.000 g/mL)
+- Rolled Oats: 90 g
+- Unsweetened Cocoa Powder: 84 g
+- Honey: 340 g (1.437 g/mL)
+- Olive Oil: 216 g (0.913 g/mL)
+- White Rice (uncooked): 185 g
+
+## High-Intent Converter Links
+- [100g All-Purpose Flour to Cups](https://grams2cups.com/?g=100&i=all-purpose-flour): 0.83 US cups (3/4 cup + 1 1/3 tbsp)
+- [200g All-Purpose Flour to Cups](https://grams2cups.com/?g=200&i=all-purpose-flour): 1.67 US cups (1 2/3 cups)
+- [500g All-Purpose Flour to Cups](https://grams2cups.com/?g=500&i=all-purpose-flour): 4.17 US cups (4 cups + 2 1/2 tbsp)
+- [200g Granulated Sugar to Cups](https://grams2cups.com/?g=200&i=granulated-sugar): 1 US cup
+- [227g Butter to Cups](https://grams2cups.com/?g=227&i=unsalted-butter): 1 US cup (2 sticks)
+- [100g Rolled Oats to Cups](https://grams2cups.com/?g=100&i=rolled-oats): 1.11 US cups (1 cup + 2 tbsp)
+- [50g Cocoa Powder to Cups](https://grams2cups.com/?g=50&i=cocoa-powder): 0.60 US cups (1/2 cup + 1 1/2 tbsp)
+- [250g Whole Milk to Metric Cup](https://grams2cups.com/?g=250&i=milk-whole&u=metric): 0.97 Metric cups
+
+## Additional Baking Tools on https://grams2cups.com/#tools
+- Oven Temperature Converter (°F ↔ °C ↔ Gas Mark with −25°F / −15°C convection adjustment)
+- Baking Pan Size & Batter Scaling Converter (6"–10" round, 8×8", 9×9", 9×13", loaf, springform, Bundt, 12-cup muffin)
+- Baker's Percentage Calculator (flour = 100%, hydration %, total dough weight scaling)
+- Yeast Converter (Instant : Active Dry : Fresh compressed = 1 : 1.25 : 3)
+- Butter Stick & Block Converter (1 US stick = 113.5 g = ½ cup = 8 tbsp; 1 EU block = 250 g)
+- Common Baking Substitutions Table (buttermilk, cake flour, brown sugar, baking powder, cornstarch, heavy cream, sour cream, chocolate, egg)
+

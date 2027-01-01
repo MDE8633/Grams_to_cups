@@ -1,0 +1,4 @@
+# Permanent 301 redirect from alternate domain to canonical domain (Netlify / Cloudflare Pages format)
+https://grams2cups.online/* https://grams2cups.com/:splat 301!
+https://www.grams2cups.online/* https://grams2cups.com/:splat 301!
+https://www.grams2cups.com/* https://grams2cups.com/:splat 301!

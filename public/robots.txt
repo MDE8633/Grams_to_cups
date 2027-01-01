@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Primary canonical domain (grams2cups.online 301-redirects here)
+Sitemap: https://grams2cups.com/sitemap.xml
